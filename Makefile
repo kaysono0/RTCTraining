@@ -1,4 +1,4 @@
-.PHONY: cert run-webrtc run-dashboard test test-unit test-e2e urls harness-smoke automation-run-once automation-run-continuous automation-task-help
+.PHONY: cert run-webrtc run-dashboard run-all stop test test-unit test-e2e urls harness-smoke automation-run-once automation-run-continuous automation-task-help
 
 PYTHON ?= .venv/bin/python
 
@@ -10,6 +10,13 @@ run-webrtc:
 
 run-dashboard:
 	$(PYTHON) -m src.dashboard.server run
+
+run-all:
+	@./scripts/stop-all.sh
+	@./scripts/run-all.sh
+
+stop:
+	@./scripts/stop-all.sh
 
 test:
 	$(PYTHON) -m pytest tests -v

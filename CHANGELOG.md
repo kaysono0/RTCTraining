@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added `make run-all` to start both WebRTC and Dashboard services in one command, with automatic certificate generation and health check.
+- Added `make stop` to stop all running services.
+- Added `scripts/run-all.sh` and `scripts/stop-all.sh` for service lifecycle management.
 - Added MIT `LICENSE`, GitHub issue templates, PR template, and Dependabot config.
 - Added `docs/api/rooms-signaling.md` for rooms, signaling, Dashboard snapshot, and test session follow-up endpoints.
 - Added `docs/open-source-release-checklist.md` with release gates and required owner-provided materials.
